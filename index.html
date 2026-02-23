@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing de Software - Material de Estudio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Testing de Software</h1>
+        <p>Apuntes de Testing - Preparados con mucho amor para el mejor ❤️</p>
+    </header>
+
+    <div class="container">
+
+        <section class="content-card">
+            <h2>Módulo 1: Calidad de Software</h2>
+            <p>La calidad se define como el grado en que un sistema satisface los requisitos especificados y las necesidades del cliente[cite: 4]. No es perfección absoluta, sino cumplir con lo que el usuario valora[cite: 5].</p>
+            
+            <button class="explain-btn" onclick="toggleSimple('q1')">¿En lenguaje sencillo?</button>
+            <div id="q1" class="simple-text">
+                "Calidad no es que sea perfecto, sino que haga lo que el cliente pidió y le sirva de verdad."
+            </div>
+
+            <p><strong>Dato clave:</strong> La calidad es subjetiva y depende del contexto[cite: 6]. Hay que evitar la <em>Falacia del Nirvana</em> (comparar el software real con un ideal imposible)[cite: 8].</p>
+            
+            <h3>¿Cómo hacemos calidad? (7 Pasos) [cite: 11]</h3>
+            <ul>
+                <li>Validar el propósito del producto[cite: 12].</li>
+                <li>Enumerar atributos (Confiabilidad, usabilidad, etc.)[cite: 13].</li>
+                <li>Cuantificar atributos con valores medibles[cite: 14].</li>
+                <li>Definir métricas y niveles de aceptación[cite: 15].</li>
+                <li>Medir el producto real o una muestra[cite: 16].</li>
+                <li>Comparar mediciones contra las métricas del paso 4[cite: 17].</li>
+                <li>Aprobar o confirmar desvíos para mejora continua[cite: 18].</li>
+            </ul>
+        </section>
+
+        <div class="random-love-container"></div>
+
+        <section class="content-card">
+            <h2>Diferencia entre QA y QC</h2>
+            <div class="image-placeholder">
+                <img src="QCQA.png" style="max-width: 100%; border-radius: 10px;">
+            </div>
+
+            <table style="width:100%; color: white; border-collapse: collapse;">
+                <tr style="background-color: var(--lavender-dark);">
+                    <th style="padding: 10px;">QA (Quality Assurance) [cite: 27]</th>
+                    <th style="padding: 10px;">QC (Quality Control) [cite: 22]</th>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--lavender-mid);">Se centra en los <strong>procesos</strong>[cite: 31, 34].</td>
+                    <td style="padding: 10px; border-bottom: 1px solid var(--lavender-mid);">Se centra en el <strong>producto final</strong>[cite: 26, 38].</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px;"><strong>Previene</strong> errores[cite: 41].</td>
+                    <td style="padding: 10px;"><strong>Detecta</strong> defectos[cite: 24, 41].</td>
+                </tr>
+            </table>
+
+            <button class="explain-btn" onclick="toggleSimple('qaqc')">¿En lenguaje sencillo?</button>
+            <div id="qaqc" class="simple-text">
+                "QA es como el chef que cuida que la cocina esté limpia y la receta se siga bien. QC es el que prueba el plato antes de servirlo para ver si tiene mucha sal."
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>El Ciclo Virtuoso de Deming [cite: 42]</h2>
+            <p>Es un modelo de mejora continua:</p>
+            <p>En la segunda imágen se muestra su verdadera representación de espiral ascendente, ya que es constante y no tiene un tope de mejora determinado</p>
+            <ol>
+
+            <div class="image-placeholder">
+                <img src="Demming.png" style="max-width: 100%; border-radius: 10px;">
+                <img src="espiral ascendente.png" style="max-width: 100%; border-radius: 10px;">
+
+            </div>
+        
+                <li><strong>Planificar:</strong> Definir objetivos y procesos[cite: 48].</li>
+                <li><strong>Hacer:</strong> Implementar lo planificado[cite: 49].</li>
+                <li><strong>Evaluar:</strong> Medir los resultados obtenidos[cite: 50].</li>
+                <li><strong>Ajustar:</strong> Informar desvíos y aplicar mejoras[cite: 51].</li>
+            </ol>
+        </section>
+
+        <div class="random-love-container"></div>
+
+        <section class="content-card">
+            <h2>Normas y Estándares (ISO/IEC 9126)</h2>
+            <p>Define 6 atributos principales para evaluar el software[cite: 56]:</p>
+            <ul>
+                <li><strong>Funcionalidad:</strong> ¿Cumple lo que debe? [cite: 57]</li>
+                <li><strong>Confiabilidad:</strong> ¿Mantiene el desempeño? [cite: 58]</li>
+                <li><strong>Usabilidad:</strong> ¿Es fácil de usar? [cite: 59]</li>
+                <li><strong>Eficiencia:</strong> ¿Usa bien los recursos? [cite: 60]</li>
+                <li><strong>Mantenibilidad:</strong> ¿Es fácil de modificar? [cite: 61]</li>
+                <li><strong>Portabilidad:</strong> ¿Se adapta a otros entornos? [cite: 62]</li>
+            </ul>
+            <h2>Sistema de Gestión de la Calidad (SGC)</h2>
+            <p>El SGC organiza los distintos documentos y prácticas que sostienen la calidad en una organización. <br>
+Se representa con una pirámide jerárquica, desde los registros hasta la política de calidad.</p>
+            <div class="image-placeholder">
+                <img src="Piramide.png" style="max-width: 100%; border-radius: 10px;">
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>Modelos de Madurez (CMMI y TMMI) [cite: 85]</h2>
+            <p>Reflejan qué tan estandarizados están los procesos de una empresa[cite: 86].</p>
+            <p>CMMI</p>
+            <div class="image-placeholder">
+                <img src="CMMI.png" style="max-width: 100%; border-radius: 10px;">
+            </div>
+
+            <p> <strong> 1. No gestionado:</strong>  trabajo reactivo, dependiente del esfuerzo individual.<br>
+            <strong> 2. Gestionado:</strong>  las actividades se planifican.<br>
+            <strong> 3. Definido:</strong>  los procesos se documentan y ejecutan según estándares.<br>
+            <strong> 4. Administrado cuantitativamente:</strong> las actividades se miden y controlan con métricas de forma cuantitativa.<br>
+            <strong> 5. Optimizado:</strong> se actúa sobre los datos para mejorar continuamente.<br>
+            </p>
+            
+            <p>TMMI</p>
+
+            <div class="image-placeholder">
+                <img src="TMMI.png" style="max-width: 100%; border-radius: 10px;">
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>Fundamentos del Testing</h2>
+            <p>El testing es una parte esencial del aseguramiento de calidad[cite: 118]. No empieza al final, debe estar presente en todo el ciclo de vida[cite: 119].</p>
+            
+            <h3>¿Error, Defecto o Falla? [cite: 184]</h3>
+            <ul>
+                <li><strong>Error:</strong> Equivocación humana (del programador o analista)[cite: 186].</li>
+                <li><strong>Defecto (Bug):</strong> Desperfecto físico en el código[cite: 188].</li>
+                <li><strong>Falla:</strong> Lo que el usuario ve cuando algo no funciona[cite: 187].</li>
+            </ul>
+
+            <button class="explain-btn" onclick="toggleSimple('error')">¿En lenguaje sencillo?</button>
+            <div id="error" class="simple-text">
+                "El programador se distrae (Error), escribe mal el código (Defecto) y cuando tú haces clic en el botón, no pasa nada (Falla)."
+            </div>
+        </section>
+
+        <div class="random-love-container"></div>
+
+
+<section class="content-card">
+            <h2>El Rol del Analista QA / Tester</h2>
+            <p>El tester no solo "prueba", sino que gestiona la calidad en todo el ciclo. Sus tareas principales son:</p>
+            <ul>
+                <li><strong>Planificación:</strong> Confeccionar estrategias, alcances y calendarios.</li>
+                <li><strong>Análisis:</strong> Estudiar requisitos para saber qué probar.</li>
+                <li><strong>Diseño:</strong> Crear <strong>Casos de Prueba</strong> detallados y priorizados.</li>
+                <li><strong>Preparación:</strong> Establecer ambientes (servidores/DB) y sets de datos.</li>
+                <li><strong>Ejecución:</strong> Correr las pruebas y registrar resultados.</li>
+                <li><strong>Control:</strong> Reportar defectos, seguir indicadores (KPIs) y asistir en el <strong>UAT</strong> (Pruebas de Usuario).</li>
+            </ul>
+            <button class="explain-btn" onclick="toggleSimple('qa-role')">¿En pocas palabras?</button>
+            <div id="qa-role" class="simple-text">
+                "El QA es el guardián del proyecto: planea cómo atacar, prepara sus herramientas, busca los fallos y ayuda al cliente a dar el visto bueno final."
+            </div>
+        </section>
+
+        <div class="random-love-container"></div>
+
+        <section class="content-card">
+            <h2>V & V: Verificación y Validación</h2>
+            <p>Son procesos paralelos que buscan detectar errores lo antes posible.</p>
+            
+            <p><strong>Verificación:</strong> ¿Estamos construyendo el sistema correctamente? Evalúa la consistencia entre las fases de desarrollo (documentos vs. código).</p>
+            
+            <p><strong>Validación:</strong> ¿Estamos construyendo el sistema que el usuario necesita? Evalúa el producto final frente a las necesidades del cliente.</p>
+
+            <button class="explain-btn" onclick="toggleSimple('vv-simple')">La diferencia clave</button>
+            <div id="vv-simple" class="simple-text">
+                "Verificar es chequear que el plano esté bien seguido. Validar es chequear que la casa le guste y le sirva al dueño."
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>Conceptos Pro: Trazabilidad y Prevención</h2>
+
+                <img src="Detección Prevención.png" style="max-width: 100%; border-radius: 10px;">
+
+            
+            <p><strong>Prevención vs. Detección:</strong> Es mejor (y más barato) prevenir errores desde el inicio que detectarlos al final, cuando el retrabajo es costoso.</p>
+            
+            <p><strong>Trazabilidad:</strong> Es la capacidad de conectar cada requisito con su prueba y sus defectos detectados. Permite saber qué impacto tiene un cambio y qué falta por probar.</p>
+
+            <button class="explain-btn" onclick="toggleSimple('trace-simple')">¿Para qué sirve la trazabilidad?</button>
+            <div id="trace-simple" class="simple-text">
+                "Es como un GPS: si algo falla, la trazabilidad te dice exactamente qué requisito se rompió y qué otras pruebas hay que volver a hacer."
+            </div>
+        </section>
+
+
+
+
+        <section class="content-card">
+            <h2>Pruebas</h2>
+            <p><strong>¿Qué es una prueba?:</strong> Es la ejecución controlada de un sistema para verificar su comportamiento. Su finalidad es descubrir defectos y confirmar el cumplimiento de requerimientos.</p>
+            
+            <p><strong>¿Qué es un caso de prueba?:</strong> Conjunto de condiciones, entradas y resultados esperados diseñados para validar una funcionalidad específica. Debe ser específico, medible y repetible.</p>
+
+            <h3>Características de un software testeable</h3>
+            <p>Para que el testing sea efectivo, el software debe ser fácil de evaluar mediante:</p>
+            <ul>
+                <li><strong>Operatividad:</strong> Ejecución bajo condiciones controladas.</li>
+                <li><strong>Observabilidad:</strong> Resultados visibles y medibles.</li>
+                <li><strong>Controlabilidad:</strong> Poder controlar datos de entrada y estados.</li>
+                <li><strong>Simplicidad:</strong> Diseño sencillo = prueba fácil.</li>
+                <li><strong>Estabilidad:</strong> Comportamiento predecible.</li>
+                <li><strong>Facilidad de comprensión:</strong> Diseño y código claros.</li>
+            </ul>
+        </section>
+
+        <div class="random-love-container"></div>
+
+        <section class="content-card">
+            <h2>Tipos de Pruebas</h2>
+            <p><strong>Pruebas funcionales:</strong> Evalúan qué hace el sistema. Verifican que cada función cumpla con los requerimientos definidos, basándose en las entradas y salidas sin importar la implementación interna.</p>
+            <p><strong>Pruebas no funcionales:</strong> Evalúan cómo se comporta el sistema, considerando requerimientos técnicos como rendimiento, seguridad o usabilidad.</p>
+            <p><strong>Pruebas estructurales:</strong> Analizan la estructura interna del software (código, arquitectura, flujo de control). Se asocian al enfoque de <strong>Caja Blanca</strong>.</p>
+            <p><strong>Pruebas asociadas al cambio:</strong> Se aplican luego de modificar el software para confirmar que no se hayan introducido nuevos defectos (Regresión).</p>
+
+            <div class="image-placeholder">
+                <img src="tipos Prueba.png" style="max-width: 100%; border-radius: 10px;" alt="Tipos de Prueba">
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>Niveles de Pruebas</h2>
+            <p>Representan las etapas del ciclo de testing, cada una con distintos objetivos y responsables:</p>
+            
+            <p><strong>Nivel 1 — Pruebas de Componentes:</strong> Evalúan unidades individuales (módulos o funciones). Responsable: Desarrollador.</p>
+            <p><strong>Nivel 2 — Pruebas de Integración:</strong> Verifican la interacción y comunicación correcta entre componentes. Responsables: Desarrolladores y Testers.</p>
+            <p><strong>Nivel 3 — Pruebas de Sistema:</strong> Evalúan el sistema completo en un entorno real. Verifica requisitos funcionales y no funcionales. Responsable: Equipo de QA.</p>
+            <p><strong>Nivel 4 — Pruebas de Aceptación:</strong> Determinan si el software satisface al cliente antes de la entrega. Responsable: Usuarios y Clientes.</p>
+        </section>
+
+        <div class="random-love-container"></div>
+
+        <section class="content-card">
+            <h2>Enfoques de Prueba: Estático y Dinámico</h2>
+            
+            <h3>1. Enfoque Estático (Sin ejecutar el programa)</h3>
+            <p><strong>A. Tipo Revisiones:</strong> De documentos, procesos y productos.</p>
+            <p><strong>B. Tipo Inspecciones:</strong> De informes de avance, casos de uso, plan de pruebas y código fuente.</p>
+            <button class="explain-btn" onclick="toggleSimple('static-benefit')">Ventaja del Estático</button>
+            <div id="static-benefit" class="simple-text">Bajo costo de detección y prevención de errores antes de que se vuelvan fallas reales.</div>
+
+            <h3>2. Enfoque Dinámico (Ejecución real del software)</h3>
+            <p><strong>A. Caja Blanca:</strong> Se ve el código fuente. Busca asegurar la cobertura de sentencias, decisiones, condiciones y caminos lógicos.</p>
+            <p><strong>B. Caja Negra:</strong> Se basa en especificaciones funcionales (entradas/salidas). Usa técnicas como Partición de Equivalencias, Valores Límite y Casos de Uso.</p>
+            <p><strong>C. Basadas en la Experiencia:</strong> Se apoyan en la intuición del tester. Incluye <strong>Pruebas exploratorias</strong> y <strong>Predicción de errores</strong>.</p>
+        </section>
+
+        <section class="content-card">
+            <h3>Los 7 Principios del Testing</h3>
+            <ol>
+                <li>El testing muestra la presencia de defectos, no su ausencia.</li>
+                <li>La exhaustividad es imposible (No se puede probar TODO).</li>
+                <li>Detección temprana: ahorra costos.</li>
+                <li>Agrupación de defectos (Pareto).</li>
+                <li>Paradoja del pesticida (Hay que rotar las pruebas).</li>
+                <li>Depende del contexto.</li>
+                <li>Ausencia de errores no garantiza utilidad.</li>
+            </ol>
+        </section>
+
+        <section class="quiz-section" id="quiz-area">
+            <h2 style="text-align: center; border: none;">🎯 Pon a prueba tu conocimiento</h2>
+            <div id="quiz-container">
+                <p style="text-align: center;">Cargando preguntas de estudio...</p>
+            </div>
+            <div id="quiz-feedback" class="love-note" style="display:none; margin-top:20px;"></div>
+        </section>
+      
+        
+         <footer>
+    <p><i> mi bomboncito lindo</i></p>
+ </footer>
+ </div> <script src="script.js"></script> </body>
+
+
+</html>
